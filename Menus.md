@@ -1,0 +1,78 @@
+These are the menu commands in Pathfinder Json.
+
+## File menu
+
+**New Character**: Create a new character sheet.
+
+**Open**: Open a character sheet file. Note that if a file was already open, unsaved changes are not kept.
+
+**Recent Items**: Open a recently created/opened character sheet.
+
+**Close**: Close the current character sheet file. Note that unsaved changes are not kept.
+
+**Save**: Save changes to the file.
+
+**Save as**: Save changes to a new file.
+
+**Reload File**: Discard all unsaved changes, and re-open the file.
+
+**Indent JSON Data**: If set, indent JSON data in the Raw JSON view and in saved files.
+
+**Exit**: Close the program. Note that unsaved changes are not kept.
+
+## Edit menu
+(only present when in Raw JSON view)
+
+**Undo**: Undo the last change to the text.
+
+**Redo**: Redo the last undone change.
+
+**Copy**: Copy the selected text to the clipboard.
+
+**Cut**: Copy the selected text, and then delete it.
+
+**Paste**: Paste in text from the clipboard at the current cursor position.
+
+**Select All**: Select all text.
+
+**Delete**: Delete the selected text.
+
+**Word Wrap**: Toggle word wrap mode. If set, lines that extend longer than the width of the window are wrapped down below.
+
+**Find**: Open the find bar to search for text.
+
+## Sheet menu
+
+**Update Calculations**: Calculate and update totals, modifiers, and AC in the sheet.
+
+**Change Totals with Updates**: Set if totals (such as save totals, skill total bonuses, etc.) should be updated when Update Calculations is run. If not set, totals will not be changed, but modifiers will still be.
+
+**Change Armor Class with Updates**: Set if the armor class (AC) should be updated when Update Calculations is run. If set, armor class is calculated by adding together all Shields and Armor, as well as all AC modifiers. The Armor/Shield totals section is updated as well.
+
+**Update Text Editor from Sheet**: Update the text editor view to match the contents of the visual sheet view.
+
+**Update Sheet from Text Editor**: Update the visual sheet view to match the contents of the text editor.
+
+## View menu
+
+**Continuous Scroll View**: All sections/tabs of the visual sheet view combined together, and you can scroll or use the sidebar to move to different areas of the sheet.
+
+**Tabbed Sheet View**: The visual sheet view, but each section is only displayed in its own tab. Use the sidebar to display different tabs of the sheet.
+
+**Raw JSON View**: Use a text editor to directly edit the JSON of the character sheet. Note that this is not recommended when creating new sheets, and instead should be used when editing existing sheets.
+
+**Color Scheme**: Change the color scheme of the user interface. Note that if using High-Contrast mode, changing the color scheme will turn off High-Contrast mode.
+
+**Use High Contrast**: Turn on High-Contrast mode. There are three High-Contrast themes available. High-Contrast mode is an accessibility option good for those who have trouble seeing text or items that are too close in color.
+
+**Filename in Titlebar**: If set, the name of the currently open file will be displayed in the title bar, rather than the name of the character. Good if editing two files with the same character name.
+
+## Help menu
+
+**View on GitHub**: Open the GitHub repository, to see the code online and learn more information about Pathfinder JSON.
+
+**Give Feedback**: Give feedback about the program, or report a problem. Feedback can be used to improve the program.
+
+**Check for Updates**: Check to see if there is a newer version of the program available. If there is, the program will display info about the new version and a way to go online to download it.
+
+**About**: View information about the program itself, as well as other legal text and information about third-party software used in the program.
