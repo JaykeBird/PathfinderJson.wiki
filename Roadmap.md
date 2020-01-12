@@ -6,12 +6,18 @@
 - Update screenshots in Screenshots folder
 
 ## Version 1.1 - March/April 2020
-- Dice roller
+- Dice roller tool
 - Use IntegerSpinner for more properties
 - Keyboard shortcut support
 - Central Options dialog
-- Markdown support in Notes? (possible)
+- Markdown support in Notes???
+
+## Version 1.2 - May/June 2020
+- Export to HTML
+- More connections to D20PFSRD
+- Other requests/desires?
 
 ## Version 2.0 - Late 2020?
 - New file format
 - Customize game system
+- Import from Hero Lab???
