@@ -4,6 +4,8 @@ These are the menu commands in Pathfinder Json.
 
 **New Character**: Create a new character sheet.
 
+**New Window**: Open another Pathfinder JSON window. This is good for when you want to have multiple sheets open at once.
+
 **Open**: Open a character sheet file. Note that if a file was already open, unsaved changes are not kept.
 
 **Recent Items**: Open a recently created/opened character sheet.
@@ -41,17 +43,13 @@ These are the menu commands in Pathfinder Json.
 
 **Find**: Open the find bar to search for text.
 
-## Sheet menu
+## Calculate menu
 
 **Update Calculations**: Calculate and update totals, modifiers, and AC in the sheet.
 
 **Change Totals with Updates**: Set if totals (such as save totals, skill total bonuses, etc.) should be updated when Update Calculations is run. If not set, totals will not be changed, but modifiers will still be.
 
 **Change Armor Class with Updates**: Set if the armor class (AC) should be updated when Update Calculations is run. If set, armor class is calculated by adding together all Shields and Armor, as well as all AC modifiers. The Armor/Shield totals section is updated as well.
-
-**Update Text Editor from Sheet**: Update the text editor view to match the contents of the visual sheet view.
-
-**Update Sheet from Text Editor**: Update the visual sheet view to match the contents of the text editor.
 
 ## View menu
 
