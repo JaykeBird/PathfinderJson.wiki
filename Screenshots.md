@@ -1,4 +1,4 @@
-Below are some screenshots showing the program in action!
+Below are some screenshots showing the program in action! These are taken from [the Screenshots folder](https://github.com/JaykeBird/PathfinderJson/tree/master/Screenshots) in the repository.
 
 ![Screenshot 1](https://github.com/JaykeBird/PathfinderJson/raw/master/Screenshots/1.png)
 ![Screenshot 2](https://github.com/JaykeBird/PathfinderJson/raw/master/Screenshots/2.png)
