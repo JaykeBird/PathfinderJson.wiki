@@ -5,14 +5,14 @@
 - Bug fixes in UiCore 1.6
 - ~Update screenshots in Screenshots folder~
 
-## Version 1.1 - March/April 2020
+## Version 1.1 - Late March - Mid-April 2020
 - Dice roller tool
 - Use IntegerSpinner for more properties
 - Keyboard shortcut support
 - Central Options dialog
 - Markdown support in Notes???
 
-## Version 1.2 - May/June 2020
+## Version 1.2 - June 2020
 - Export to HTML
 - More connections to D20PFSRD
 - Other requests/desires?
