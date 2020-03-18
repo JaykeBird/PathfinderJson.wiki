@@ -5,8 +5,13 @@
 - Bug fixes in UiCore 1.6
 - ~Update screenshots in Screenshots folder~
 
+## Version 1.0.1 - Late March 2020
+- Add crash report window
+- Add auto-check updates
+
 ## Version 1.1 - Late March - Mid-April 2020
 - Dice roller tool
+- Toolbar
 - Use IntegerSpinner for more properties
 - Keyboard shortcut support
 - Central Options dialog
