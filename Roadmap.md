@@ -9,7 +9,7 @@
 - Add crash report window
 - Add auto-check updates
 
-## Version 1.1 - Late March - Mid-April 2020
+## Version 1.1 - April 2020
 - Dice roller tool
 - Toolbar
 - Use IntegerSpinner for more properties
