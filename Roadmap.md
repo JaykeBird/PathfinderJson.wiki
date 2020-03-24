@@ -12,13 +12,15 @@
 ## Version 1.1 - April 2020
 - Dice roller tool
 - Toolbar
-- Use IntegerSpinner for more properties
+- JSON editor options
 - Keyboard shortcut support
 - Central Options dialog
 - Markdown support in Notes???
 
 ## Version 1.2 - June 2020
 - Export to HTML
+- Use IntegerSpinner in more properties
+- Better Base Attack Bonus editor
 - More connections to D20PFSRD
 - Other requests/desires?
 
