@@ -71,8 +71,10 @@ These are the menu commands in Pathfinder Json.
 
 **View on GitHub**: Open the GitHub repository, to see the code online and learn more information about Pathfinder JSON.
 
-**Give Feedback**: Give feedback about the program, or report a problem. Feedback can be used to improve the program.
+**Feedback/Issues**: Give feedback about the program, or report a problem. Feedback can be used to improve the program. (In previous versions, this was named **Give Feedback**.)
 
 **Check for Updates**: Check to see if there is a newer version of the program available. If there is, the program will display info about the new version and a way to go online to download it.
+
+**Auto Check on Startup**: Set if the program should try to check for updates when you open it. It only checks for updates once per day this way, but you can always have it check at any time by selecting Check for Updates.
 
 **About**: View information about the program itself, as well as other legal text and information about third-party software used in the program.
