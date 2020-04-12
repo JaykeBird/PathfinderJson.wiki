@@ -20,7 +20,7 @@ These are the menu commands in Pathfinder Json.
 
 **Indent JSON Data**: If set, indent JSON data in the Raw JSON view and in saved files.
 
-**Exit**: Close the program. Note that unsaved changes are not kept.
+**Exit**: Close the program.
 
 ## Edit menu
 (only present when in Raw JSON view)
@@ -50,6 +50,8 @@ These are the menu commands in Pathfinder Json.
 **Change Totals with Updates**: Set if totals (such as save totals, skill total bonuses, etc.) should be updated when Update Calculations is run. If not set, totals will not be changed, but modifiers will still be.
 
 **Change Armor Class with Updates**: Set if the armor class (AC) should be updated when Update Calculations is run. If set, armor class is calculated by adding together all Shields and Armor, as well as all AC modifiers. The Armor/Shield totals section is updated as well.
+
+**Auto Update Modifiers**: Set if ability modifiers (Strength, Charisma, etc.) should be updated throughout the entire sheet automatically when the abilities themselves are changed. If not set, modifiers will only be changed when Update Calculations is pressed.
 
 ## View menu
 
