@@ -3,7 +3,7 @@
 ## Version 1.0 - February 2020
 - Bug fixes from 0.9.4 version
 - Bug fixes in UiCore 1.6
-- ~Update screenshots in Screenshots folder~
+- Update screenshots in Screenshots folder
 
 ## Version 1.0.1 - Late March 2020
 - Add crash report window
