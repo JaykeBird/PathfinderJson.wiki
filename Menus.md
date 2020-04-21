@@ -73,6 +73,8 @@ These are the menu commands in Pathfinder Json.
 
 **Feedback/Issues**: Give feedback about the program, or report a problem. Feedback can be used to improve the program. (In previous versions, this was named **Give Feedback**.)
 
+**Keyboard shortcuts**: Display a list of keyboard shortcuts included by default in Pathfinder JSON.
+
 **Check for Updates**: Check to see if there is a newer version of the program available. If there is, the program will display info about the new version and a way to go online to download it.
 
 **Auto Check on Startup**: Set if the program should try to check for updates when you open it. It only checks for updates once per day this way, but you can always have it check at any time by selecting Check for Updates.
