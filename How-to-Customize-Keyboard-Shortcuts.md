@@ -1,4 +1,4 @@
-For version 1.1, keyboard shortcut support is being added to PathfinderJSON. By pressing the appropriate keys on the keyboard at the same time, you can execute commands from the menus, without needing to click on anything.
+For version 1.1, [keyboard shortcut support](https://github.com/JaykeBird/PathfinderJson/wiki/Keyboard-Shortcuts) is being added to PathfinderJSON. By pressing the appropriate keys on the keyboard at the same time, you can execute commands from the menus, without needing to click on anything.
 
 The keyboard shortcut support feature was added by using the keyboard shortcut module from my other program, Shine Calendar. Shine Calendar's keyboard shortcut module included the ability to edit and save customizations to an XML file. PathfinderJSON does not (currently) contain an in-app way to edit customizations, but it can read customized keyboard shortcuts from a well-formatted XML file.
 
