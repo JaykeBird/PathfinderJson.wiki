@@ -15,12 +15,13 @@
 - JSON editor options
 - Keyboard shortcut support
 - Central Options dialog
-- Markdown support in Notes???
 
 ## Version 1.2 - June 2020
 - Export to HTML
+- Auto save
 - Use IntegerSpinner in more properties
 - Better Base Attack Bonus editor
+- Markdown support in Notes
 - More connections to D20PFSRD
 - Other requests/desires?
 
