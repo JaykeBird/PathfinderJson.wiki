@@ -24,7 +24,7 @@ The file should be arranged as such:
 </shortcuts>
 ```
 
-Each keyboard shortcut must be in its own element, such as the `ks` element above. The actual names of the elements don't matter, as long as they contain a `comb`, `keyid`, and `methodid` attribute. I will explain these attributes shortly.
+Each keyboard shortcut must be in its own element, such as the `ks` element above. The actual names of the elements don't matter (it can be `ks` or `shortcut` or whatever), as long as they contain a `comb`, `keyid`, and `methodid` attribute. These attributes are explained below:
 
 ### Keyboard combinations (`comb`)
 
@@ -77,9 +77,9 @@ The final part is inputting the actual command you want to run when you activate
 | Edit > Word Wrap                                 | WordWrap |
 | Edit > Find                                      | Find |
 | Calculate > Update Calculations                  | Update |
-| Calculate > Change Totals with Updates *         | N/A |
-| Calculate > Calculate Armor Class with Updates * | N/A |
-| Calculate > Auto Update Modifiers *              | N/A |
+| Calculate > Change Totals with Updates *         | UpdateTotals |
+| Calculate > Calculate Armor Class with Updates * | UpdateAc |
+| Calculate > Auto Update Modifiers *              | AutoUpdate |
 | View > Continuous Scroll View                    | Scroll |
 | View > Tabbed Sheet View                         | Tabs |
 | View > Raw JSON View                             | RawJson |
@@ -95,7 +95,7 @@ The final part is inputting the actual command you want to run when you activate
 | Help > Auto Check on Startup                     | AutoCheck |
 | Help > About                                     | About |
 
-**Note**: * As of version 1.1, these items in the Calculate menu cannot be accessed/controlled via keyboard shortcuts. This will be changed in a later version.
+**Note**: * Prior to version 1.1.2, these items in the Calculate menu cannot be accessed/controlled via keyboard shortcuts. Starting in version 1.1.2 and later, they can be accessed like any other menu item.
 
 ## Example File
 
