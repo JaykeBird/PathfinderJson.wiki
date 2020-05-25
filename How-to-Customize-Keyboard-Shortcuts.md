@@ -87,6 +87,7 @@ The final part is inputting the actual command you want to run when you activate
 | View > Color Scheme                              | Colors |
 | View > Use High Contrast                         | HighContrast |
 | View > Filename in Titlebar                      | Filename |
+| Tools > Dice Roller                              | DiceRoll |
 | Tools > Text Editor Font                         | EditorFont |
 | Tools > Options                                  | Options |
 | Help > View on GitHub                            | Github |
