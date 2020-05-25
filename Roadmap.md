@@ -16,7 +16,7 @@
 - Keyboard shortcut support
 - Central Options dialog
 
-## Version 1.2 - June 2020
+## Version 1.2 - Late June/July 2020
 - Export to HTML
 - Auto save
 - Use IntegerSpinner in more properties
