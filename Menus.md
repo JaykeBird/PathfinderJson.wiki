@@ -61,11 +61,21 @@ These are the menu commands in Pathfinder Json.
 
 **Raw JSON View**: Use a text editor to directly edit the JSON of the character sheet. Note that this is not recommended when creating new sheets, and instead should be used when editing existing sheets.
 
+**Show Toolbar**: Set if the toolbar should be visible at the top of the window. If unchecked, the toolbar will not be shown. The toolbar allows quick access to certain commands.
+
 **Color Scheme**: Change the color scheme of the user interface. Note that if using High-Contrast mode, changing the color scheme will turn off High-Contrast mode.
 
 **Use High Contrast**: Turn on High-Contrast mode. There are three High-Contrast themes available. High-Contrast mode is an accessibility option good for those who have trouble seeing text or items that are too close in color.
 
 **Filename in Titlebar**: If set, the name of the currently open file will be displayed in the title bar, rather than the name of the character. Good if editing two files with the same character name.
+
+## Tools menu
+
+**Dice Roller**: Opens the Dice Roller window. The Dice Roller window uses a cryptographically-secure random number generator, and allows you to roll dice virtually.
+
+**Text Editor Font**: Change the font that used in the Raw JSON editor. This change is saved for future instances of Pathfinder JSON.
+
+**Options**: Opens the Options window to display all the options available to change in Pathfinder JSON. 
 
 ## Help menu
 
