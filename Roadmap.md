@@ -5,7 +5,7 @@
 - Bug fixes in UiCore 1.6
 - Update screenshots in Screenshots folder
 
-## Version 1.0.1 - Late March 2020
+### Version 1.0.1 - Late March 2020
 - Add crash report window
 - Add auto-check updates
 
@@ -15,6 +15,11 @@
 - JSON editor options
 - Keyboard shortcut support
 - Central Options dialog
+
+### Version 1.1.2 - Early June 2020
+- Improvements to High Contrast mode
+- Fix for Base Attack Bonus calculations
+- Bug fixes
 
 ## Version 1.2 - Late June/July 2020
 - Export to HTML
