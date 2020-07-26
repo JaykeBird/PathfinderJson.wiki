@@ -21,7 +21,7 @@
 - Fix for Base Attack Bonus calculations
 - Bug fixes
 
-## Version 1.2 - Late June/July 2020
+## Version 1.2 - August 2020
 - Export to HTML
 - Auto save
 - Use IntegerSpinner in more properties
