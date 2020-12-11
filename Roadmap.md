@@ -21,16 +21,28 @@
 - Fix for Base Attack Bonus calculations
 - Bug fixes
 
-## Version 1.2 - August 2020
-- Export to HTML
+## Version 1.2 - November 2020
 - Auto save
-- Use IntegerSpinner in more properties
-- Better Base Attack Bonus editor
 - Markdown support in Notes
 - More connections to D20PFSRD
-- Other requests/desires?
+- Re-design of entire window to better support various display options
 
-## Version 2.0 - Late 2020?
-- New file format
-- Customize game system
-- Import from Hero Lab???
+## Version 1.2.1 - January 2021
+- "Keep on Top" function for Dice Roller
+- Bug fixes
+
+## Version 1.3 - Early 2021
+- Undo/redo for sheet view
+- Dark mode
+- Redesigned list editors
+- Redesign of Options window
+- Export to HTML / Printing
+
+## Version 1.4 - Mid-2021
+- Customize abilities
+- Included spell, feat list
+- Use IntegerSpinner for more properties?
+
+## Version 2.0 - Late 2021/Early 2022
+- Rewrite using AvaloniaUI or MAUI
+- Support Mac, Linux
