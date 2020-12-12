@@ -7,6 +7,7 @@ These are the keyboard shortcuts in PathfinderJSON by default. If you want to cr
 * **Ctrl+S**: Save
 * **Ctrl+Alt+S**: Save as
 * **F12**: Save as
+* **Ctrl+Alt+R**: Reload file (version 1.2.1 and later)
 * **Ctrl+K**: Update calculations
 * **F5**: Update calculations
 * **Ctrl+1**: Continuous scroll view
@@ -14,5 +15,6 @@ These are the keyboard shortcuts in PathfinderJSON by default. If you want to cr
 * **Ctrl+3**: Raw JSON view
 * **Ctrl+E**: Raw JSON view
 * **F8**: Show/hide toolbar
+* **Ctrl+D**: Show Dice Roller window (version 1.2.1 and later)
 * **Ctrl+F1**: Feedback/Issues
 * **Ctrl+Alt+F1**: About
