@@ -1,4 +1,5 @@
-These are the menu commands in Pathfinder Json.
+These are the menu commands in PathfinderJson.
+(Also, please see [the page listing keyboard shortcuts](https://github.com/JaykeBird/PathfinderJson/wiki/Keyboard-Shortcuts) available in PathfinderJson.)
 
 ## File menu
 
