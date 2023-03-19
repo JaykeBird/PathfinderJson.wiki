@@ -11,15 +11,17 @@ PathfinderJson is available in various different releases: the x64 release, the 
 
 So we'll want to look at your System About page to get the info we're looking for.
 
-### Quick way
+### Quick way (Windows 10/11)
 
-If you're on Windows 10 or Windows 11 (regardless of the language you're currently running), you can press the "Windows" and "R" keys together to open the Run dialog. In there, type "`ms-settings:about`" (without the quotes) and hit Enter. Ideally, you should then see the Settings app appear. If you get an error message in response, then let's try the other slower way.
+If you're on Windows 10 or Windows 11, you can press the "Windows" and "R" keys together to open the Run dialog. In there, type "`ms-settings:about`" (without the quotes) and hit Enter. Ideally, you should then see the Settings app appear; if it does, continue to step 2. If you get an error message in response, then let's try the other slower way.
 
-### Slower way (English only)
+### Slower way
 
-To get started, you'll want to open the Control Panel. You can use the search box on your taskbar or open your Start menu and then type in "Control Panel". Open up the Control Panel from there, and then in the search field in the top-right of the window, you'll then want to type "System". You may see a number of search results come up, but you'll want to specifically click on the text "System" that should be at the top of the results. (If you're not running an English version of Windows, you'll have to translate the search terms you're typing in.)
+(If you're not running an English version of Windows, you'll need to translate the text that I'll ask you to type in.)
 
-From there, you'll be brought to a window that'll give us the info we're looking for!
+To get started, you'll want to open the Control Panel. The quickest way is to use the search box on your taskbar or Start menu, and type in "Control Panel". Once you've opened the Control Panel, go to the search field in the top-right of the window and type "System". You may see a number of search results come up, but you'll want to specifically click on the actual word "System", which should be at the top of the results.
+
+From there, you'll be brought to a window that'll give us the info we're looking for! Now you can continue to step 2.
 
 ## Step 2: Processor type
 
@@ -34,4 +36,4 @@ You may have to scroll, but look for the line that says "System type". This will
 
 In case you're not super sure what OS you have, you can also see it on this very same page! You'll want to look for a section that says "Windows specifications" or "Windows edition" (again, this may differ on non-English versions of Windows). In that section, it'll tell you if you have Windows 7, Windows 10, Windows 11, or Windows... something else.
 
-For PathfinderJson, as long as you're running Windows 7 or a higher number, then you should be able to run it just fine.
+For PathfinderJson, as long as you're running Windows 7 or a higher number, then you should be able to run it just fine. (Note that you Windows 7 users will need to make sure you have the latest updates installed.)
