@@ -20,6 +20,8 @@ These are the menu commands in PathfinderJson.
 
 **Reload File**: Discard all unsaved changes, and re-open the file.
 
+**Sheet Settings**: display a settings dialog that allow you to change how PathfinderJson handles certain aspects of the currently open sheet
+
 **Indent JSON Data**: If set, indent JSON data in the Raw JSON view and in saved files.
 
 **Exit**: Close the program.
@@ -67,9 +69,9 @@ These are the menu commands in PathfinderJson.
 
 **Color Scheme**: Change the color scheme of the user interface. Note that if using High-Contrast mode, changing the color scheme will turn off High-Contrast mode.
 
-**Use High Contrast**: Turn on High-Contrast mode. There are three High-Contrast themes available. High-Contrast mode is an accessibility option good for those who have trouble seeing text or items that are too close in color.
+**Use High Contrast**: Turn on High-Contrast mode. There are three High-Contrast themes available. High-Contrast mode is an accessibility option useful for those who have trouble seeing text or items that are too close in color (in PathfinderJSON 1.2.3, this was combined into the Color Scheme menu option).
 
-**Filename in Titlebar**: If set, the name of the currently open file will be displayed in the title bar, rather than the name of the character. Good if editing two files with the same character name.
+**Filename in Titlebar**: If set, the name of the currently open file will be displayed in the title bar, rather than the name of the character. Useful if you're editing two files with the same character name.
 
 ## Tools menu
 
