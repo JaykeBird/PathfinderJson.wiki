@@ -21,4 +21,9 @@ To get started, you'll want to head to [Mottokrosh's website](http://charactersh
 
 ## Uploading files back to Mottokrosh's site
 
-At the current time, Mottokrosh's website does not support files being uploaded to the site. This may be changing soon, and I'll update this guide when this happens, but for now, once a file is downloaded, it's stuck as a file.
+On the home page of Mottokrosh's site, if you scroll to the bottom, you should see a large button that says "Upload JSON Character Sheet". On the upload page, use the "Choose files" option and select the character sheet you want to upload. Afterwards, click the "Upload Files" button and you should see it appear on the website!
+
+![Upload JSON Character Sheet button](https://user-images.githubusercontent.com/1905005/226155040-024ff4db-1f5c-44be-ac8d-2fe2b7b643ea.png)
+
+
+Note that some PathfinderJSON-specific text or settings, such as changing which ability modifier is used for a skill, is discarded when you upload to Mottokrosh's site.
